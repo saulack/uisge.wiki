@@ -37,7 +37,7 @@ Functional Component Hierarchy
 (same view as dashboard, but with different posts from the redux store)
 
  * `PostShowContainer` + `postShow`
-    * State: `post[id], `user[id]` , `body`
+    * State: `post[id]` , `User[id]` , `drink[id]` , `body`, `image_url`
 
     ![](https://i.imgur.com/aHw4YRj.jpg)
 
