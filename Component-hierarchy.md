@@ -23,7 +23,7 @@ Functional Component Hierarchy
     * State: `Posts`, `Users`
   * Components 
     * `PostInexItem` 
-      * State: `post[id]` , `User[id]` , `body`
+      * State: `post[id]` , `User[id]` , `drink[id]` , `body`, `image_url`
 
    ![a](https://i.imgur.com/tiBo9Xc.jpg)
 
