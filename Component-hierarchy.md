@@ -45,4 +45,4 @@ Functional Component Hierarchy
  *`SessionFormContainer` + `SessionForm` 
     * State: errors.login
 
-    ![](https://i.imgur.com/BpoNJq0.jpg)
+    ![](https://i.imgur.com/kAb1bES.jpg)
