@@ -22,8 +22,8 @@ Functional Component Hierarchy
 * `PostIndexContainer` + `PostIndex` 
   * State: `Posts`, `Users`
   * Components 
-    *PostInexItem 
-      *State: `post[id]`, `User[id]`
+    * PostInexItem 
+      * State: `post[id]` , `User[id]`
 
    ![a](https://i.imgur.com/tiBo9Xc.jpg)
     
