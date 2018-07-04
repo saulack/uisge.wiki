@@ -1,10 +1,10 @@
 # Sample State
 {
-  entities: {
-     posts: {
+    entities: {
+      posts: {
        1: {
         id: 1,
-         body: "Drinking Lagavulin 16yr",
+        body: "Drinking Lagavulin 16yr",
         location: Kingston Hall, NYC
         author_id: 11,
       },
