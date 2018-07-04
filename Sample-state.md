@@ -1,13 +1,15 @@
 # Sample State
 {
   entities: {
-    posts: {
-      1: {
+     posts: {
+       1: {
         id: 1,
-        body: "Drinking Lagavulin 16yr",
+         body: "Drinking Lagavulin 16yr",
         location: Kingston Hall, NYC
         author_id: 11,
       },
+
+
       2: {
         id: 2,
          body: "Nothing like a Laphroig neat keep those rocks away from me glass",
@@ -23,6 +25,8 @@
         username: "Macleod",
         img_url: "https://i.ytimg.com/vi/KbATiiVx4zQ/hqdefault.jpg"
       },
+
+
       15: {
         id: 15,
         username: "Dutchess",
@@ -30,12 +34,17 @@
       }
     }
   },
+
+
   ui: {
     loading: true/false
   },
+
+
   errors: {
     login: ["Sorry Lad, Maybe try again"],
     chirpForm: ["If ya don't say nothing, Ya cant post nothing"],
   },
+
   session: { currentUserId: 15 }
 }
