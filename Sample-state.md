@@ -37,15 +37,15 @@
   },
 
 
-  ui: {
-    loading: true/false
-  },
+   ui: {
+     loading: true/false
+   },
 
 
-  errors: {
-    login: ["Sorry Lad, Maybe try again"],
-    chirpForm: ["If ya don't say nothing, Ya cant post nothing"],
-  },
+   errors: {
+     login: ["Sorry Lad, Maybe try again"],
+     chirpForm: ["If ya don't say nothing, Ya cant post nothing"],
+   },
 
-  session: { currentUserId: 15 }
-}
+   session: { currentUserId: 15 }
+ }
