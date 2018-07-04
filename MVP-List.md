@@ -16,11 +16,10 @@ Uisge, an Untappd clone, is a social media application that allows users to publ
 * Users can view others users posts.
 
 
- ## 4. Toasts
-* Logged in users can toast ("like") another users post.
 
- ## 5. Dashboard and Profile
+
+ ## 4. Dashboard and Profile
 * Logged in users have a dashboard of other users posts. 
 * Logged in users have a public profile of their previous posts. 
 
- ## 6. Production README
+ ## 5. Production README
