@@ -25,5 +25,5 @@ Functional Component Hierarchy
     *PostInexItem 
       *State: `post[id]`, `User[id]`
 
-![a](/home/saulack/Downloads/feed.jpg)
+   ![a](https://imgur.com/tiBo9Xc)
     
