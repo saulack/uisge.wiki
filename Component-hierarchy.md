@@ -42,7 +42,7 @@ Functional Component Hierarchy
     ![](https://i.imgur.com/tiBo9Xc.jpg)
 
 ## Session 
- *`SessionFormContainer` + `SessionForm` 
-    * State: errors.login
+ *`SessionFormContainer` + `SessionForm`
+     * State: errors.login
 
     ![](https://i.imgur.com/kAb1bES.jpg)
