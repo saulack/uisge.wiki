@@ -14,7 +14,7 @@ Functional Component Hierarchy
 ## NavBar 
  * Components
    * `SessionButtonContainer` + `SessionButtons` 
-      *State `session`
+      * State `session`
 
 # Main Page 
 ***
