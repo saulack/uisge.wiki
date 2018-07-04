@@ -39,7 +39,7 @@ Functional Component Hierarchy
  * `PostShowContainer` + `postShow`
     * State: `post[id], `user[id]` , `body`
 
-    ![](https://imgur.com/aHw4YRj)
+    ![](https://imgur.com/a/0trJHSA)
 
 ## Session 
  *`SessionFormContainer` + `SessionForm`
