@@ -1,6 +1,6 @@
 ## MVP List
 
-Uisge, a Untappd clone, is a social media application that allows users to publicly share their experiences, ratings, and thoughts about Scotch-whiskey known in Scottish Gaelic as  uisge-beatha translating to Water of life.
+Uisge, an Untappd clone, is a social media application that allows users to publicly share their experiences, ratings, and thoughts about Scotch-whiskey known in Scottish Gaelic as  uisge-beatha translating to Water of life.
 
 ### **1. Hosting on Heroku**
 
