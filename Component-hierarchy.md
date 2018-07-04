@@ -4,7 +4,7 @@
 Functional Component Hierarchy
 ***
 
- *  `Root`
+*  `Root`
    * `App`
      * `navBar`
      * `MainPage`
