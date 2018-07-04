@@ -23,8 +23,4 @@ Uisge, an Untappd clone, is a social media application that allows users to publ
 * Logged in users have a dashboard of other users posts. 
 * Logged in users have a public profile of their previous posts. 
 
- ## 6. Search
-* Users can search other users through text 
-* Users can search specific Scotch bottles by text
-
- ## 7. Production README
+ ## 6. Production README
