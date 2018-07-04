@@ -7,6 +7,7 @@ Functional Component Hierarchy
 *  `Root`
    * `App`
      * `navBar`
+     * `addBottle`
      * `MainPage`
      * `Footer`
 
