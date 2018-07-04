@@ -35,4 +35,10 @@ Functional Component Hierarchy
         * State: `chirps[:id]`, `users[:id]` , `body`  
 
 (same view as dashboard, but with different posts from the redux store)
+
+ * `PostShowContainer` + `postShow`
+    * State: `post[id], `user[id]` , `body`
+
+    ![](https://i.imgur.com/tiBo9Xc.jpg)
+
     
