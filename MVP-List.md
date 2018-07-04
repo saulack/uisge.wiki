@@ -9,7 +9,7 @@ Uisge, an Untappd clone, is a social media application that allows users to publ
 * Users can't use certain features without logging in (posts & toasts).
 
  ## 3. Posts
-* Logged in users can post what Scoth they are drinking.
+* Logged in users can post what Scotch they are drinking.
 * Logged in users can rate what the drink on a scale from 1-5.
 * Logged in users can  upon selection automatically add a location of where they are drinking.
 * Logged in users can edit their posts.  
