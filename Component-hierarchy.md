@@ -16,4 +16,14 @@ Functional Component Hierarchy
    * `SessionButtonContainer` + `SessionButtons` 
       *State `session`
 
-## Posts 
+# Main Page 
+***
+## Posts
+* `PostIndexContainer` + `PostIndex` 
+  * State: `Posts`, `Users`
+  * Components 
+    *PostInexItem 
+      *State: `post[id]`, `User[id]`
+
+    ![](/home/saulack/Downloads/feed.jpg)
+
