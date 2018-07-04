@@ -11,3 +11,8 @@ Functional Component Hierarchy
      * `Footer`
 
 ## NavBar 
+ * Components
+   * `SessionButtonContainer` + `SessionButtons` 
+      *State `session`
+
+## Posts 
