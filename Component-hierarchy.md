@@ -3,10 +3,10 @@
 
 Functional Component Hierarchy
 ***
-*  `Root`
-  * `App`
-    * `navBar`
-    * `MainPage`
-    * `Footer`
+ *  `Root`
+   * `App`
+     * `navBar`
+     * `MainPage`
+     * `Footer`
 
 ## NavBar 
