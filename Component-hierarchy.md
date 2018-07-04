@@ -32,7 +32,7 @@ Functional Component Hierarchy
      * State: posts, users
   * Components:
       * PostIndexItem
-        * State: `chirps[:id]`, `users[:id]` , `body`  
+        * State: `post[id]` , `User[id]` , `drink[id]` , `body`, `image_url` 
 
 (same view as dashboard, but with different posts from the redux store)
 
