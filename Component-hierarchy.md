@@ -20,18 +20,19 @@ Functional Component Hierarchy
 ***
 ## Posts
 * `PostIndexContainer` + `PostIndex` 
-  * State: `Posts`, `Users`
+    * State: `Posts`, `Users`
   * Components 
     * PostInexItem 
-      * State: `post[id]` , `User[id]`
+      * State: `post[id]` , `User[id]` , `body`
 
    ![a](https://i.imgur.com/tiBo9Xc.jpg)
 
 
- * ProfileIndexContainer + ChirpIndex
-State: chirps, users
-Components:
-ChirpIndexItem
-State: chirps[:id], users[:id]
-(same view as dashboard, but with different chirps from the redux store)
+ * ProfileIndexContainer + PostIndex
+     * State: posts, users
+  * Components:
+      * PostIndexItem
+        * State: `chirps[:id]`, `users[:id]` , `body`  
+
+(same view as dashboard, but with different posts from the redux store)
     
