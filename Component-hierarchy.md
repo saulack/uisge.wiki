@@ -19,7 +19,7 @@ Functional Component Hierarchy
 # Main Page 
 ***
 ## Posts
-* `PostIndexContainer` + `PostIndex` 
+* `PostIndexContainer` + `PostIndexItem` 
     * State: `Posts`, `Users`
   * Components 
     * `PostInexItem` 
@@ -28,7 +28,7 @@ Functional Component Hierarchy
    ![a](https://i.imgur.com/tiBo9Xc.jpg)
 
 
- * `ProfileIndexContainer` + `PostIndex`
+ * `ProfileIndexContainer` + `PostIndexItem`
      * State: posts, users
   * Components:
       * PostIndexItem
