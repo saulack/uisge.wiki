@@ -25,7 +25,15 @@
 |column name |data type |details |
 |------------|----------|--------|
 |id | integer |not null, primary key|
-|Scotch | string | not null, indexed, unique|
+|bottle | string | not null, indexed, unique|
 |type| string |not null|
 |region | string | not null |
 |timestamp | datetime | not null |
+
+### Ratings joins table
+|column name |data type |details |
+|------------|----------|--------|
+|id |integer | not null primary key|
+|rating | integer | not null |
+|user_id| integer | not null foreign key, indexed|
+|drink_id| integer | not null, foreign key, indexed|
