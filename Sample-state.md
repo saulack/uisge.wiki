@@ -1,20 +1,21 @@
 # Sample State
 {
     entities: {
+
       posts: {
-       1: {
-        id: 1,
-        body: "Drinking Lagavulin 16yr",
-        location: Kingston Hall, NYC
-        author_id: 11,
-      },
+        1: {
+         id: 1,
+         body: "Drinking Lagavulin 16yr",
+         location: Kingston Hall, NYC
+         author_id: 11,
+       },
 
 
-      2: {
-        id: 2,
-         body: "Nothing like a Laphroig neat keep those rocks away from me glass",
-         location: Coops, New Orleans, LA
-        author_id: 25
+       2: {
+         id: 2,
+          body: "Nothing like a Laphroig neat keep those rocks away from me glass",
+          location: Coops, New Orleans, LA
+         author_id: 25
       }
  
           
