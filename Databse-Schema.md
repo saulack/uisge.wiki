@@ -7,7 +7,7 @@
 | Id|integer| not null,primary key |
 | username | string|not null, indexed|
 |email |string |not null, indexed, uniq|
-|img_url|string|notNull|
+|img_url|string| |
 |password_digest | string | not null, indexed, unique|
 |timestamp | datetime| not null|
 
@@ -19,6 +19,7 @@
 |author_id | integer | not null, indexed, foreign key |
 |drink_Id | integer | not null |
 |timestamp | datetime | not null |
+|image_url|string| foreign key|
 
 
 ### Drinks
@@ -34,6 +35,7 @@
 |column name |data type |details |
 |------------|----------|--------|
 |id |integer | not null primary key|
+|image_url| string || 
 |rating | integer | not null |
 |user_id| integer | not null foreign key, indexed|
 |drink_id| integer | not null, foreign key, indexed|
