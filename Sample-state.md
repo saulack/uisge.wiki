@@ -65,11 +65,11 @@ entities: {
 
         13: { id: 13 
 
-              bottle: "Lagavulin"
+              bottle: "Lagavulin 16yr"
 
-              type: "Islay"
+              type: "Islay single malt"
 
-              region: "Isles"
+              region: "Islay"
 
               ratingId: 5,
 
