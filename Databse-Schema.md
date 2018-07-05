@@ -19,7 +19,7 @@
 |`author_id` | integer | not null, indexed, foreign key |
 |`drink_Id` | integer | not null, indexed foreign key |
 |`image_url`|string| default image|
-|`geolocation`| string |  default null|
+|`location`| string |  default null|
 |`timestamp` | datetime | not null |
 
 
