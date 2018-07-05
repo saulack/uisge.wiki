@@ -1,89 +1,89 @@
-... entities: {
+entities: {
 
-.....users: { 
-.............1: { id: 1
+  users: { 
+      1: { id: 1,
 
-..................username: "Macleod14"
+          username: "Macleod14",
 
-..................email: "therecanbeonlyone@gmail.com"
+          email: "therecanbeonlyone@gmail.com",
 
-..................img_url: http://www.images.com/thispareticularusersimage/
+          img_url: http://www.images.com/thispareticularusersimage/,
 
-..................postIds: [1, 7, 15, 92]
-.................},
+          postIds: [1, 7, 15, 92]
+        },
 
-.............2:{ id: 2
+      2:{ id: 2,
 
-.................username: Canceco
+          username: Canceco,
 
-.................email: "noimnotjose@yahoo.com"
+          email: "noimnotjose@yahoo.com",
 
-.................img_url: "http://www.images.com/whousesyahoo/"
+          img_url: "http://www.images.com/whousesyahoo/",
 
-.................postIds: [12, 4, 18, 14]
+          postIds: [12, 4, 18, 14]
 
-...............}
+        }
 
-.............},
+      },
 
-.....Posts: { 
+   Posts: { 
 
-.............3: { id: 3
+      3: { id: 3
 
-..................body: "Thats yummy in my tummy"
+           body: "Thats yummy in my tummy"
 
-..................authorId: 7 
+          authorId: 7 
 
-..................drinkId: 22 
+          drinkId: 22 
 
-..................rating: 4.7
+          rating: 4.7
 
-.................."imageUrl: http://www.picsofstuff.com/laphroigisdelicious"
+          "imageUrl: http://www.picsofstuff.com/laphroigisdelicious"
 
-................},
+         },
 
-............12: { id: 12
+    12: { id: 12
 
-...................body: "thats one smokey meatball"
+          body: "thats one smokey meatball"
 
-...................authorId: 2 
+          authorId: 2 
 
-...................drinkId: 13 
+          drinkId: 13 
 
-...................rating: 5
+          rating: 5
 
-...................imageUrl: "http://www.picsofstuff.com/itdoesntgetbetterthanlagavulin"
+          imageUrl: "http://www.picsofstuff.com/itdoesntgetbetterthanlagavulin"
+ 
+         }
 
-..................}
+       },
 
-.............},
+     Bottles: { 
 
-.....Bottles: { 
+        13: { id: 13 
 
-............13: { id: 13 
+              bottle: "Lagavulin"
 
-..................bottle: "Lagavulin"
+              type: "Islay"
 
-..................type: "Islay"
+              region: "Isles"
 
-..................region: "Isles"
+              rating: 5
 
-..................rating: 5
+            },
 
-.................},
+         10: { id: 10 
 
-.............10: { id: 10 
+               bottle: "The Peat Monster"
 
-...................bottle: "The Peat Monster"
+               type: "Blend"
 
-...................type: "Blend"
+               region: "Caol Ila"
 
-...................region: "Caol Ila"
+               rating: 4.5
 
-...................rating: 4.5
+              }
 
-.................}
+         }
 
-...............}
-
-...} 
+      } 
