@@ -8,7 +8,7 @@ entities: {
 
           email: "therecanbeonlyone@gmail.com",
 
-          img_url: http://www.images.com/thispareticularusersimage/,
+          imgUrl: http://www.images.com/thispareticularusersimage/,
 
           postIds: [1, 7, 15, 92]
         },
@@ -19,7 +19,7 @@ entities: {
 
           email: "noimnotjose@yahoo.com",
 
-          img_url: "http://www.images.com/whousesyahoo/",
+          imgUrl: "http://www.images.com/whousesyahoo/",
 
           postIds: [12, 4, 18, 14]
 
@@ -39,7 +39,7 @@ entities: {
 
           rating: 4.7
 
-          "imageUrl: http://www.picsofstuff.com/laphroigisdelicious"
+          imageUrl: "http://www.picsofstuff.com/laphroigisdelicious"
 
          },
 
