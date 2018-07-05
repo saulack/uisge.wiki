@@ -43,7 +43,7 @@ entities: {
 
           imageUrl: "http://www.picsofstuff.com/laphroigisdelicious"
 
-          geolocation: "Kingston hall, New York, NY"
+          location: "Kingston hall, New York, NY"
 
          },
 
@@ -59,7 +59,7 @@ entities: {
 
           imageUrl: "http://www.picsofstuff.com/itdoesntgetbetterthanlagavulin"
 
-          geolocation: "Little Mimis, New Orleans, LA"
+          location: "Little Mimis, New Orleans, LA"
  
          }
 
