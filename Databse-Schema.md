@@ -39,4 +39,5 @@
 |`rating` | integer | not null |
 |`geolocation`| string |  default null|
 |`user_id`| integer | not null foreign key, indexed|
+|`post_id` | integer | not null, foreign key, indexed|
 |`drink_id`| integer | not null, foreign key, indexed|
