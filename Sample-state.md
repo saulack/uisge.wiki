@@ -1,51 +1,50 @@
-# Sample State
-{
-    entities: {
+entities: {
+    users: { 
+            1: { id: 1
+               username: Macleod14
+               email: therecanbeonlyone@gmail.com
+               img_url: http://www.images.com/thispareticularusersimage/
+               postIds: [1, 7, 15, 92]
+               },
+            2:{ id: 2
+                username: Canceco
+                email: noimnotjose@yahoo.com
+                img_url: http://www.images.com/whousesyahoo/
+                postIds: [12, 4, 18, 14]
+              }
+           },
 
-      posts: {
-        1: {
-         id: 1,
-         body: "Drinking Lagavulin 16yr",
-         location: Kingston Hall, NYC
-         author_id: 11,
-       },
+    Posts: { 
+           3: { id: 3
+                body: "Thats yummy in my tummy"
+                authorId: 7 
+                drinkId: 22 
+                rating: 4.7
+                imageUrl: http://www.picsofstuff.com/laphroigisdelicious
+            },
+           12: { id: 12
+                body: "Thats yummy in my tummy"
+                authorId: 2 
+                drinkId: 13 
+                rating: 5
+                imageUrl: http://www.picsofstuff.com/itdoesntgetbetterthanlagavulin
+            }
 
+          },
 
-       2: {
-         id: 2,
-          body: "Nothing like a Laphroig neat keep those rocks away from me glass",
-          location: Coops, New Orleans, LA
-         author_id: 25
-      }
- 
-          
+  Bottles: { 
+            13: { id: 13 
+                  bottle: Lagavulin
+                  type: "Islay"
+                  region: "Isles"
+                  rating: 5
+                },
+            10: { id: 10 
+                  bottle: "The Peat Monster"
+                  type: "Blend"
+                  region: "Caol Ila"
+                  rating: 4.5
+                }
+           }
 
-    users: {
-      11: {
-        id: 11,
-        username: "Macleod",
-        img_url: "https://i.ytimg.com/vi/KbATiiVx4zQ/hqdefault.jpg"
-      },
-
-
-      15: {
-        id: 15,
-        username: "Dutchess",
-        img_url: "http://blog.baxterofcalifornia.com/wp-content/uploads/2016/03/Archer-Shaving1.jpg"
-      }
-    }
-  },
-
-
-   ui: {
-    loading: true/false
-   },
-
-
-    errors: {
-      login: ["Sorry Lad, Maybe try again"],
-      chirpForm: ["If ya don't say nothing, Ya cant post nothing"],
-    },
-
-    session: { currentUserId: 15 }
-  }
+      } 
