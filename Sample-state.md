@@ -96,15 +96,21 @@ entities: {
       },
 
  Ui: {
+
      loading: true/false
+
      },
 
-session: { currentUserid: 33 },
+session: { 
+
+           currentUserid: 33 
+
+         },
 
 
 errors: { 
 
-         login: ["User, or Password is incorrect. Please try again"],
+         login: ["User, or Password is incorrect. Please try again"]
  
         }
 
