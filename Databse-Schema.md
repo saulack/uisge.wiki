@@ -5,9 +5,9 @@
 |Colum name| data type | details             |
 |----------|-----------|---------------------|
 | Id|integer| not null,primary key |
-| username | string|not null, indexed|
-|email |string |not null, indexed, uniq|
-|img_url|string| |
+| username | string|not null, indexed, uniqe|
+|email |string |not null, indexed, uniqe|
+|img_url|string| | default image|
 |password_digest | string | not null, indexed, unique|
 |timestamp | datetime| not null|
 
@@ -17,9 +17,10 @@
 |id | integer | not null, primary key
 |body | text | not null, |
 |author_id | integer | not null, indexed, foreign key |
-|drink_Id | integer | not null |
+|drink_Id | integer | not null, indexed foreign key |
 |timestamp | datetime | not null |
-|image_url|string| |
+|image_url|string| | default image|
+
 
 
 ### Drinks
@@ -36,5 +37,6 @@
 |------------|----------|--------|
 |id |integer | not null primary key|
 |rating | integer | not null |
+|geolocation| string |  default null|
 |user_id| integer | not null foreign key, indexed|
 |drink_id| integer | not null, foreign key, indexed|
