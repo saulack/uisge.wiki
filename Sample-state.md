@@ -29,7 +29,7 @@ entities: {
 
       },
 
-   Posts: { 
+     Posts: { 
 
       3: { id: 3
 
@@ -42,6 +42,8 @@ entities: {
           rating: 4.7
 
           imageUrl: "http://www.picsofstuff.com/laphroigisdelicious"
+
+          geolocation: "Kingston hall, New York, NY"
 
          },
 
@@ -56,6 +58,8 @@ entities: {
           rating: 5
 
           imageUrl: "http://www.picsofstuff.com/itdoesntgetbetterthanlagavulin"
+
+          geolocation: "Little Mimis, New Orleans, LA"
  
          }
 
