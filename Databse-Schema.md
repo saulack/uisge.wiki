@@ -18,8 +18,9 @@
 |`body` | text | not null, |
 |`author_id` | integer | not null, indexed, foreign key |
 |`drink_Id` | integer | not null, indexed foreign key |
-|`timestamp` | datetime | not null |
 |`image_url`|string| default image|
+|`geolocation`| string |  default null|
+|`timestamp` | datetime | not null |
 
 
 
@@ -37,7 +38,6 @@
 |------------|----------|--------|
 |`id` |integer | not null primary key|
 |`rating` | integer | not null |
-|`geolocation`| string |  default null|
 |`user_id`| integer | not null foreign key, indexed|
 |`post_id` | integer | not null, foreign key, indexed|
 |`drink_id`| integer | not null, foreign key, indexed|
