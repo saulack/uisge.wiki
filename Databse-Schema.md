@@ -19,7 +19,7 @@
 |author_id | integer | not null, indexed, foreign key |
 |drink_Id | integer | not null |
 |timestamp | datetime | not null |
-|image_url|string| foreign key|
+|image_url|string| |
 
 
 ### Drinks
@@ -35,7 +35,6 @@
 |column name |data type |details |
 |------------|----------|--------|
 |id |integer | not null primary key|
-|image_url| string || 
 |rating | integer | not null |
 |user_id| integer | not null foreign key, indexed|
 |drink_id| integer | not null, foreign key, indexed|
