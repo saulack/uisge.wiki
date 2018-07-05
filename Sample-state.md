@@ -69,7 +69,9 @@ entities: {
 
               region: "Isles"
 
-              ratingId: 5
+              ratingId: 5,
+
+              postIds: [12, 87, 44]
 
             },
 
@@ -81,7 +83,9 @@ entities: {
 
                region: "Caol Ila"
 
-               ratingId: 4.5
+               ratingId: 4.5,
+
+               postIds: [8, 16, 50]
 
               }
 
