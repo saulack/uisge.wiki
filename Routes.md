@@ -32,10 +32,10 @@
 ***
 
 Frontend Routes
-`#/login`
-`#/signup`
-`#/feed` - general posts homepage
-`#/users/:userId` - user profile
-`#/posts/new` - create a post
-`#/posts/:postId` - post show
-`#/posts/:postId/edit` - update post
+* `#/login`
+* `#/signup`
+* `#/feed` - general posts homepage
+* `#/users/:userId` - user profile
+* `#/posts/new` - create a post
+* `#/posts/:postId` - post show
+* `#/posts/:postId/edit` - update post
