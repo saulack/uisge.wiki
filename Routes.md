@@ -14,8 +14,8 @@
 ### `Posts`
 * `GET /api/posts` - returns posts
 * `GET /api/posts/:id` - returns single post
-* `POST /api/posts - Create post
-* `PATCH api/posts/:id - edit post
+* `POST /api/posts` - Create post
+* `PATCH api/posts/:id` - edit post
 * `DELETE /api/posts/:id` = remove a post
 
 ### Bottles 
