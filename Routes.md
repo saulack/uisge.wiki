@@ -1,7 +1,8 @@
 # Routes
 ***
 
-## Backend
+## Api Endpoints
+**
 
 ### `Users` 
 * `GET /api/users` - returns users
