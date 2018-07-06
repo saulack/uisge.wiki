@@ -2,7 +2,7 @@
 ***
 
 ## Api Endpoints
-**
+
 
 ### `Users` 
 * `GET /api/users` - returns users
@@ -28,3 +28,14 @@
 * `GET /api/bottles/:id` - returns single post
 * `PATCH api/posts/:id` - edit post
 * `DELETE /api/posts/:id` = remove a post
+
+***
+
+Frontend Routes
+`#/login`
+`#/signup`
+`#/feed` - general posts homepage
+`#/users/:userId` - user profile
+`#/posts/new` - create a post
+`#/posts/:postId` - post show
+`#/posts/:postId/edit` - update post
