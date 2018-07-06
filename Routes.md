@@ -14,8 +14,8 @@
 ### `Posts`
 * `GET /api/posts` - returns posts
 * `GET /api/posts/:id` - returns single post
-* `Post /api/posts - Create post
-* `Patch api/posts/:id - edit post
+* `POST /api/posts - Create post
+* `PATCH api/posts/:id - edit post
 * `DELETE /api/posts/:id` = remove a post
 
 ### Bottles 
@@ -25,5 +25,5 @@
 ### Ratings 
 * `GET /api/bottles` - returns posts
 * `GET /api/bottles/:id` - returns single post
-* `Patch api/posts/:id - edit post
+* `PATCH api/posts/:id` - edit post
 * `DELETE /api/posts/:id` = remove a post
