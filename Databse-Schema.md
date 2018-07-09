@@ -7,7 +7,6 @@
 | `Id`|integer| not null,primary key |
 | `username` | string|not null, indexed, uniqe|
 |`email` |string |not null, indexed, uniqe|
-|`img_url` |string| default image|
 |`password_digest` | string | not null, indexed, unique|
 |`timestamp` | datetime| not null|
 
@@ -18,7 +17,6 @@
 |`body` | text | not null, |
 |`author_id` | integer | not null, indexed, foreign key |
 |`drink_Id` | integer | not null, indexed foreign key |
-|`image_url`|string| default image|
 |`location`| string |  default null|
 |`timestamp` | datetime | not null |
 
