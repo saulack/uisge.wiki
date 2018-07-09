@@ -29,7 +29,7 @@ entities: {
 
       },
 
-     Posts: { 
+     posts: { 
 
       3: { id: 3
 
@@ -65,7 +65,7 @@ entities: {
 
        },
 
-     Bottles: { 
+     bottles: { 
 
         13: { id: 13 
 
@@ -99,7 +99,7 @@ entities: {
 
       },
 
- Ui: {
+ ui: {
 
      loading: true/false
 
