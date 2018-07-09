@@ -1,6 +1,6 @@
 {
 
-entities: {
+`entities`: {
 
      users: { 
 
@@ -29,7 +29,7 @@ entities: {
 
       },
 
-     posts: { 
+     `posts`: { 
 
       3: { id: 3
 
@@ -65,7 +65,7 @@ entities: {
 
        },
 
-     bottles: { 
+     `bottles`: { 
 
         13: { id: 13 
 
@@ -99,20 +99,20 @@ entities: {
 
       },
 
- ui: {
+ `ui`: {
 
      loading: true/false
 
      },
 
-session: { 
+`session`: { 
 
            currentUserid: 33 
 
          },
 
 
-errors: { 
+`errors`: { 
 
          login: ["User, or Password is incorrect. Please try again"]
  
