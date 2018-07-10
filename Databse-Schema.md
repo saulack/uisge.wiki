@@ -37,5 +37,5 @@
 |`id` | integer |not null, primary key|
 |`type`| string |not null|
 |`region` | string | not null |
-| post_id | integer | not_null foreign key|
-| `timestamp`| datetime | not null |
+| `post_id` | integer | not_null foreign key|
+| `timestamp` | datetime | not null |
