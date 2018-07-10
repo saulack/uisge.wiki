@@ -14,6 +14,7 @@
 |column name|data tpe|details |
 |-----------|--------|--------|
 |`id` | integer | not null, primary key
+|`rating` | integer | not null |
 |`body` | text | not null, |
 |`author_id` | integer | not null, indexed, foreign key |
 |`drink_Id` | integer | not null, indexed foreign key |
@@ -27,16 +28,14 @@
 |------------|----------|--------|
 |`id` | integer |not null, primary key|
 |`bottle` | string | not null, indexed, unique|
-|`type`| string |not null|
-|`region` | string | not null |
+| `post_id`| integer | not_null | 
 |`timestamp` | datetime | not null |
 
-### Ratings joins table
+### Joins table
 |column name |data type |details |
 |------------|----------|--------|
-|`id` |integer | not null primary key|
-|`rating` | integer | not null |
-|`user_id`| integer | not null foreign key, indexed|
-|`post_id` | integer | not null, foreign key, indexed|
-|`drink_id`| integer | not null, foreign key, indexed|
-| `timestamps`| datetime| not null|
+|`id` | integer |not null, primary key|
+|`type`| string |not null|
+|`region` | string | not null |
+| post_id | integer | not_null foreign key|
+| `timestamp`| datetime | not null |
