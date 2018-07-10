@@ -45,6 +45,8 @@
 
           location: "Kingston hall, New York, NY"
 
+          rating: 4.5,
+
          },
 
     12: { id: 12
@@ -59,25 +61,27 @@
 
           imageUrl: "http://www.picsofstuff.com/itdoesntgetbetterthanlagavulin"
 
-          location: "Little Mimis, New Orleans, LA"
+          rating: 4.7
  
          }
 
        },
 
-     `bottles`: { 
+     `drinks`: { 
 
         13: { id: 13 
 
-              bottle: "Lagavulin 16yr"
+              bottle_name: "Lagavulin 16yr"
 
               type: "Islay single malt"
 
-              region: "Islay"
+              description: "smokey like roasted wood out of fresh out of a fire"
 
               ratingId: 5,
 
               postIds: [12, 87, 44]
+
+              image_url: http://www.picsofStuff.com/melikeyscotchy
 
             },
 
@@ -89,9 +93,11 @@
 
                region: "Caol Ila"
 
-               ratingId: 4.5,
+               description: "suffice to say its full of pete"
 
                postIds: [8, 16, 50]
+
+               image_url: http://www.worlwidewebpisc.com/moc/csipbewediorlw
 
               }
 
