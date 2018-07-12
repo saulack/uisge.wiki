@@ -27,8 +27,9 @@
 |------------|----------|--------|
 |`id` | integer |not null, primary key|
 |`bottle_name` | string | not null, indexed, unique|
-|type_id| integer | not null, foreign key
+|`type_id`| integer | not null, foreign key
 | `description` | text | not null |
+| `user_id`| integer | not null |
 |`timestamp` | datetime | not null |
 
 ### Types
