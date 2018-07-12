@@ -2,9 +2,9 @@
 
 Uisge, an Untappd clone, is a social media application that allows users to publicly share their experiences, ratings, and thoughts about Scotch-whiskey known in Scottish Gaelic as  uisge-beatha translating to Water of life.
 
- ##   1. Hosting on Heroku
+ ##   1. Hosting on Heroku (Jul 10 2018)
 
- ## 2. New Account Creation, login
+ ## 2. New Account Creation, login (jul 12 2018)
 * Users can sign up, sign in, log out.
 * Users can't use certain features without logging in (posts & toasts).
 
